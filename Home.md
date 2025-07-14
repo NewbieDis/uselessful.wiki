@@ -1,0 +1,1 @@
+since discord has length limit, i making suggestion at this wiki
