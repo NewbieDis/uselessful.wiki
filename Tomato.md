@@ -1,5 +1,6 @@
 Desc : Red and Round Vegetable? Fruit?
-Type : Solid Item,Food
+
+Type : Solid Item, Food
 
 ## How to Make:
 ### Recipe 1
