@@ -10,7 +10,7 @@ Type : Solid Item,Food
 * Cost : **Water x 100** and **1MMF/s** with **10 seconds**
 
 ## Usage
-### **Washed Tomato**
-* Structure : Food Washer
+### **[Washed Tomato](https://github.com/NewbieDis/uselessful/wiki/Washed-Tomato)**
+* Structure : **Food Washer**
 * Full Recipe : **_Tomato x 2_**, **Filtered Water x5** and **250kMF/s** with **0.2 seconds**
 
