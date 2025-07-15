@@ -1,5 +1,5 @@
 Desc : Red and Round Vegetable? Fruit?
-
+Type : Solid Item,Food
 
 ## How to Make:
 ### Recipe 1
@@ -7,5 +7,10 @@ Desc : Red and Round Vegetable? Fruit?
 * Cost : Full Plant Module Setup
 ### Recipe 2
 * Structure : **Hydroponics**
-* Cost : **Water x 20** and **1MMF/s** with **10 seconds**
+* Cost : **Water x 100** and **1MMF/s** with **10 seconds**
+
+## Usage
+### **Washed Tomato**
+* Structure : Food Washer
+* Full Recipe : **_Tomato x 2_**, **Filtered Water x5** and **250kMF/s** with **0.2 seconds**
 
