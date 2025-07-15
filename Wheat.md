@@ -11,7 +11,7 @@ Type : Solid Item, Ingredient
 * Cost : **Water x 100** and **70kMF/s** with **10 seconds** --> **Wheat x1**
 
 ## Usage
-### **[Washed Tomato](https://github.com/NewbieDis/uselessful/wiki/Washed-Tomato)**
+### **[Cleaned Wheat](https://github.com/NewbieDis/uselessful/wiki/Washed-Tomato)**
 * Structure : **Food Washer**
 * Full Recipe : **_Tomato x 2_**, **Filtered Water x5** and **250kMF/s** with **0.2 seconds** **--> Washed Tomato x2**
 
