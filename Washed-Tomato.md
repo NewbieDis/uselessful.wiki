@@ -4,4 +4,4 @@ Type : Solid Item, Food
 
 ## How to Make
 * Structure : **Food Washer**
-* Recipe : **Tomato x 2**, **Filtered Water x5** and **250kMF/s** with **0.2 seconds**  **-->** **Washed Tomato x2**
+* Recipe : **[Tomato](https://github.com/NewbieDis/uselessful/wiki/Tomato) x 2**, **Filtered Water x5** and **250kMF/s** with **0.2 seconds**  **-->** **Washed Tomato x2**
