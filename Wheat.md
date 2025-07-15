@@ -8,7 +8,7 @@ Type : Solid Item, Ingredient
 * Cost : Full Plant Module Setup
 ### Recipe 2
 * Structure : **Hydroponics**
-* Cost : **Water x 100** and **100kMF/s** with **10 seconds** --> **Wheat x1**
+* Cost : **Water x 100** and **70kMF/s** with **10 seconds** --> **Wheat x1**
 
 ## Usage
 ### **[Washed Tomato](https://github.com/NewbieDis/uselessful/wiki/Washed-Tomato)**
